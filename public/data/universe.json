@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-08T08:37:43.737Z",
+  "generated_at": "2026-11-15T08:51:06.186Z",
   "list_source": "NSE archives EQUITY_L",
   "seed_fallback_used": false,
   "list_attempts": [
     {
       "name": "NSE archives EQUITY_L",
       "status": 200,
-      "rows": 2598
+      "rows": 2601
     }
   ],
-  "total": 2598,
+  "total": 2601,
   "by_exchange": {
-    "NSE": 2598
+    "NSE": 2601
   },
   "note": "Candidate list (no coverage-probe). Coverage is determined by the batch scrape; see dcf-metadata.json.",
-  "ms": 568,
+  "ms": 3095,
   "tickers": [
     {
       "ticker": "20MICRONS.NS",
@@ -3569,6 +3569,11 @@
     {
       "ticker": "ESDS.NS",
       "name": "ESDS Software Solution Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "ESFL.NS",
+      "name": "Essen Speciality Films Limited",
       "exchange": "NSE"
     },
     {
@@ -10782,6 +10787,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "SPELS.NS",
+      "name": "SPEL Semiconductor Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "SPENCERS.NS",
       "name": "Spencer's Retail Limited",
       "exchange": "NSE"
@@ -11214,6 +11224,11 @@
     {
       "ticker": "SUVEN.NS",
       "name": "Suven Life Sciences Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "SUVID-RE.NS",
+      "name": "Suvidhaa Infoserve Limited-RE",
       "exchange": "NSE"
     },
     {

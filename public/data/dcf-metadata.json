@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-08T09:17:27.558Z",
-  "universe_total": 2598,
-  "attempted": 2598,
-  "covered": 2106,
+  "generated_at": "2026-11-15T09:30:36.458Z",
+  "universe_total": 2601,
+  "attempted": 2601,
+  "covered": 2107,
   "ddm_covered": 60,
   "no_dcf": 30,
-  "failed": 402,
+  "failed": 404,
   "missing": 0,
   "stale": 0,
   "run": {
     "start_at": 0,
-    "slice": 2598,
+    "slice": 2601,
     "next_cursor": null,
-    "attempted": 2598,
-    "succeeded": 2106,
+    "attempted": 2601,
+    "succeeded": 2107,
     "no_dcf": 90,
-    "failed": 402,
+    "failed": 404,
     "stale_kept": 0,
-    "duration_s": 2382.8,
-    "avg_ms_per_company": 917
+    "duration_s": 2369.3,
+    "avg_ms_per_company": 911
   },
   "failures": [
     {
@@ -42,11 +42,11 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "ACEVECTOR.NS",
+      "ticker": "ACGL.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "ACGL.NS",
+      "ticker": "ACEVECTOR.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
@@ -82,11 +82,11 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "AGL.NS",
+      "ticker": "AGOL.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "AGOL.NS",
+      "ticker": "AGL.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
@@ -110,19 +110,19 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "AMARJOTHI.NS",
-      "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
-    },
-    {
       "ticker": "AMBALALSA.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "ANSALBU.NS",
+      "ticker": "AMARJOTHI.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
       "ticker": "ANNU.NS",
+      "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
+    },
+    {
+      "ticker": "ANSALBU.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
@@ -218,11 +218,11 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "BELDING.NS",
+      "ticker": "BELLACASA.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "BELLACASA.NS",
+      "ticker": "BELDING.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
@@ -254,11 +254,11 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "BLIL.NS",
+      "ticker": "BLEL.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "BLEL.NS",
+      "ticker": "BLIL.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
@@ -374,11 +374,11 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "DEEP.NS",
+      "ticker": "DEEPA.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "DEEPA.NS",
+      "ticker": "DEEP.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
