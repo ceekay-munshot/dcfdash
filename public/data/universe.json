@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-15T08:51:06.186Z",
+  "generated_at": "2026-11-22T09:23:39.004Z",
   "list_source": "NSE archives EQUITY_L",
   "seed_fallback_used": false,
   "list_attempts": [
     {
       "name": "NSE archives EQUITY_L",
       "status": 200,
-      "rows": 2601
+      "rows": 2598
     }
   ],
-  "total": 2601,
+  "total": 2598,
   "by_exchange": {
-    "NSE": 2601
+    "NSE": 2598
   },
   "note": "Candidate list (no coverage-probe). Coverage is determined by the batch scrape; see dcf-metadata.json.",
-  "ms": 3095,
+  "ms": 800,
   "tickers": [
     {
       "ticker": "20MICRONS.NS",
@@ -2037,6 +2037,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "BRAHMVIRAT.NS",
+      "name": "BRAHM VIRAT INDUSTRIES CORPORATION LIMITED",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "BRIGADE.NS",
       "name": "Brigade Enterprises Limited",
       "exchange": "NSE"
@@ -3167,11 +3172,6 @@
       "exchange": "NSE"
     },
     {
-      "ticker": "DRAGARWQ.NS",
-      "name": "Dr Agarwals Eye Hospital Limited",
-      "exchange": "NSE"
-    },
-    {
       "ticker": "DRCSYSTEMS.NS",
       "name": "DRC Systems India Limited",
       "exchange": "NSE"
@@ -3404,11 +3404,6 @@
     {
       "ticker": "ELLEN.NS",
       "name": "Ellenbarrie Industrial Gases Limited",
-      "exchange": "NSE"
-    },
-    {
-      "ticker": "ELPROINTL.NS",
-      "name": "Elpro International Limited",
       "exchange": "NSE"
     },
     {
@@ -5739,6 +5734,11 @@
     {
       "ticker": "JKPAPER.NS",
       "name": "JK Paper Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "JKSHAH.NS",
+      "name": "J.K.Shah Commerce Education Limited",
       "exchange": "NSE"
     },
     {
@@ -10342,11 +10342,6 @@
       "exchange": "NSE"
     },
     {
-      "ticker": "SHIVAM-RE1.NS",
-      "name": "Shivam Autotech Ltd-RE",
-      "exchange": "NSE"
-    },
-    {
       "ticker": "SHIVAMAUTO.NS",
       "name": "Shivam Autotech Limited",
       "exchange": "NSE"
@@ -10447,8 +10442,8 @@
       "exchange": "NSE"
     },
     {
-      "ticker": "SHUKRAPHAR.NS",
-      "name": "Shukra Pharmaceuticals Limited",
+      "ticker": "SHUKRAMED.NS",
+      "name": "Shukra Medtech Limited",
       "exchange": "NSE"
     },
     {
@@ -11224,11 +11219,6 @@
     {
       "ticker": "SUVEN.NS",
       "name": "Suven Life Sciences Limited",
-      "exchange": "NSE"
-    },
-    {
-      "ticker": "SUVID-RE.NS",
-      "name": "Suvidhaa Infoserve Limited-RE",
       "exchange": "NSE"
     },
     {
@@ -12514,11 +12504,6 @@
     {
       "ticker": "VIPULLTD.NS",
       "name": "Vipul Limited",
-      "exchange": "NSE"
-    },
-    {
-      "ticker": "VIRAT.NS",
-      "name": "Virat Industries Limited",
       "exchange": "NSE"
     },
     {
