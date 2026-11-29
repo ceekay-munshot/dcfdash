@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-22T10:03:03.621Z",
-  "universe_total": 2598,
-  "attempted": 2598,
-  "covered": 2107,
+  "generated_at": "2026-11-29T10:32:18.306Z",
+  "universe_total": 2604,
+  "attempted": 2604,
+  "covered": 2108,
   "ddm_covered": 60,
-  "no_dcf": 30,
-  "failed": 401,
+  "no_dcf": 40,
+  "failed": 396,
   "missing": 0,
   "stale": 0,
   "run": {
     "start_at": 0,
-    "slice": 2598,
+    "slice": 2604,
     "next_cursor": null,
-    "attempted": 2598,
-    "succeeded": 2107,
-    "no_dcf": 90,
-    "failed": 401,
+    "attempted": 2604,
+    "succeeded": 2108,
+    "no_dcf": 100,
+    "failed": 396,
     "stale_kept": 0,
-    "duration_s": 2363.9,
-    "avg_ms_per_company": 910
+    "duration_s": 2392.5,
+    "avg_ms_per_company": 919
   },
   "failures": [
     {
@@ -46,19 +46,11 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "ACEVECTOR.NS",
-      "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
-    },
-    {
       "ticker": "ACSTECH.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
       "ticker": "ADDIND.NS",
-      "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
-    },
-    {
-      "ticker": "ADROITIND.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
@@ -110,11 +102,11 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "AMARJOTHI.NS",
+      "ticker": "AMBALALSA.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "AMBALALSA.NS",
+      "ticker": "AMARJOTHI.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
@@ -123,10 +115,6 @@
     },
     {
       "ticker": "ANSALBU.NS",
-      "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
-    },
-    {
-      "ticker": "AONESTEELS.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
@@ -150,10 +138,6 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "ARMEE.NS",
-      "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
-    },
-    {
       "ticker": "ARYAMAN.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
@@ -170,11 +154,11 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "ASTAR.NS",
+      "ticker": "ASSAMENT.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
-      "ticker": "ASSAMENT.NS",
+      "ticker": "ASTAR.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
@@ -362,6 +346,10 @@
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
     {
+      "ticker": "CRYSTALCP.NS",
+      "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
+    },
+    {
       "ticker": "CSM.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     },
@@ -419,6 +407,18 @@
     },
     {
       "ticker": "EKI.NS",
+      "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
+    },
+    {
+      "ticker": "ELANTAS.NS",
+      "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
+    },
+    {
+      "ticker": "ELCIDIN.NS",
+      "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
+    },
+    {
+      "ticker": "ELEVATE.NS",
       "reason": "carrier script (window.most) not found — page may be gated, a challenge, or markup changed"
     }
   ]

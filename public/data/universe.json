@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-22T09:23:39.004Z",
+  "generated_at": "2026-11-29T09:52:25.031Z",
   "list_source": "NSE archives EQUITY_L",
   "seed_fallback_used": false,
   "list_attempts": [
     {
       "name": "NSE archives EQUITY_L",
       "status": 200,
-      "rows": 2598
+      "rows": 2604
     }
   ],
-  "total": 2598,
+  "total": 2604,
   "by_exchange": {
-    "NSE": 2598
+    "NSE": 2604
   },
   "note": "Candidate list (no coverage-probe). Coverage is determined by the batch scrape; see dcf-metadata.json.",
-  "ms": 800,
+  "ms": 2212,
   "tickers": [
     {
       "ticker": "20MICRONS.NS",
@@ -2677,6 +2677,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "CRYSTALCP.NS",
+      "name": "Crystal Crop Protection Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "CSBBANK.NS",
       "name": "CSB Bank Limited",
       "exchange": "NSE"
@@ -4702,6 +4707,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "HEGRAPHITE.NS",
+      "name": "HEG Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "HEIDELBERG.NS",
       "name": "HeidelbergCement India Limited",
       "exchange": "NSE"
@@ -6492,11 +6502,6 @@
       "exchange": "NSE"
     },
     {
-      "ticker": "LAL.NS",
-      "name": "Lorenzini Apparels Limited",
-      "exchange": "NSE"
-    },
-    {
       "ticker": "LALITHAA.NS",
       "name": "Lalithaa Jewellery Mart Limited",
       "exchange": "NSE"
@@ -6864,6 +6869,11 @@
     {
       "ticker": "MAHABANK.NS",
       "name": "Bank of Maharashtra",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "MAHACOAL.NS",
+      "name": "Mahanadi Coalfields Limited",
       "exchange": "NSE"
     },
     {
@@ -7352,6 +7362,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "MITSU.NS",
+      "name": "Mitsu Chem Plast Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "MITTAL.NS",
       "name": "Mittal Life Style Limited",
       "exchange": "NSE"
@@ -7492,6 +7507,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "MONTEIL.NS",
+      "name": "MONTEIL LIMITED",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "MOREPENLAB.NS",
       "name": "Morepen Laboratories Limited",
       "exchange": "NSE"
@@ -7544,6 +7564,11 @@
     {
       "ticker": "MRF.NS",
       "name": "MRF Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "MROTEK.NS",
+      "name": "MRO-TEK Networks Limited",
       "exchange": "NSE"
     },
     {
@@ -8189,6 +8214,11 @@
     {
       "ticker": "OLECTRA.NS",
       "name": "Olectra Greentech Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "OLIL.NS",
+      "name": "Oneclick Logistics India Limited",
       "exchange": "NSE"
     },
     {
@@ -8914,6 +8944,11 @@
     {
       "ticker": "PRAVEG.NS",
       "name": "Praveg Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "PRAXIS-RE3.NS",
+      "name": "Praxis Home Retail Limited-RE",
       "exchange": "NSE"
     },
     {
@@ -12074,11 +12109,6 @@
     {
       "ticker": "UMESLTD.NS",
       "name": "Usha Martin Education & Solutions Limited",
-      "exchange": "NSE"
-    },
-    {
-      "ticker": "UMIYA-MRO.NS",
-      "name": "UMIYA BUILDCON LIMITED",
       "exchange": "NSE"
     },
     {
