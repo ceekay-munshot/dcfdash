@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-29T09:52:25.031Z",
+  "generated_at": "2026-12-06T09:55:18.202Z",
   "list_source": "NSE archives EQUITY_L",
   "seed_fallback_used": false,
   "list_attempts": [
     {
       "name": "NSE archives EQUITY_L",
       "status": 200,
-      "rows": 2604
+      "rows": 2608
     }
   ],
-  "total": 2604,
+  "total": 2608,
   "by_exchange": {
-    "NSE": 2604
+    "NSE": 2608
   },
   "note": "Candidate list (no coverage-probe). Coverage is determined by the batch scrape; see dcf-metadata.json.",
-  "ms": 2212,
+  "ms": 660,
   "tickers": [
     {
       "ticker": "20MICRONS.NS",
@@ -1982,6 +1982,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "BONLON-RE.NS",
+      "name": "Bonlon Industries Limited-RE",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "BONLON.NS",
       "name": "Bonlon Industries Limited",
       "exchange": "NSE"
@@ -3812,6 +3817,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "FOODLINK.NS",
+      "name": "Foodlink F&B Holdings (India) Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "FOODSIN.NS",
       "name": "Foods & Inns Limited",
       "exchange": "NSE"
@@ -5329,6 +5339,11 @@
     {
       "ticker": "INDUSTOWER.NS",
       "name": "Indus Towers Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "INFINIUM.NS",
+      "name": "Infinium Pharmachem Limited",
       "exchange": "NSE"
     },
     {
@@ -8947,11 +8962,6 @@
       "exchange": "NSE"
     },
     {
-      "ticker": "PRAXIS-RE3.NS",
-      "name": "Praxis Home Retail Limited-RE",
-      "exchange": "NSE"
-    },
-    {
       "ticker": "PRAXIS.NS",
       "name": "Praxis Home Retail Limited",
       "exchange": "NSE"
@@ -10677,6 +10687,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "SMLMAH-RE.NS",
+      "name": "SML Mahindra Limited-RE",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "SMLMAH.NS",
       "name": "SML Mahindra Limited",
       "exchange": "NSE"
@@ -10814,6 +10829,11 @@
     {
       "ticker": "SPECTRUM.NS",
       "name": "Spectrum Electrical Industries Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "SPECTSTM.NS",
+      "name": "Spectrum Talent Management Limited",
       "exchange": "NSE"
     },
     {
