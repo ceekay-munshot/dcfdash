@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-06T09:55:18.202Z",
+  "generated_at": "2026-12-13T15:33:37.393Z",
   "list_source": "NSE archives EQUITY_L",
   "seed_fallback_used": false,
   "list_attempts": [
     {
       "name": "NSE archives EQUITY_L",
       "status": 200,
-      "rows": 2608
+      "rows": 2615
     }
   ],
-  "total": 2608,
+  "total": 2615,
   "by_exchange": {
-    "NSE": 2608
+    "NSE": 2615
   },
   "note": "Candidate list (no coverage-probe). Coverage is determined by the batch scrape; see dcf-metadata.json.",
-  "ms": 660,
+  "ms": 744,
   "tickers": [
     {
       "ticker": "20MICRONS.NS",
@@ -1437,6 +1437,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "BAJAJNIV.NS",
+      "name": "Bajaj Nivesh Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "BAJAJST.NS",
       "name": "Bajaj Steel Industries Limited",
       "exchange": "NSE"
@@ -1982,11 +1987,6 @@
       "exchange": "NSE"
     },
     {
-      "ticker": "BONLON-RE.NS",
-      "name": "Bonlon Industries Limited-RE",
-      "exchange": "NSE"
-    },
-    {
       "ticker": "BONLON.NS",
       "name": "Bonlon Industries Limited",
       "exchange": "NSE"
@@ -2439,6 +2439,11 @@
     {
       "ticker": "CIPLA.NS",
       "name": "Cipla Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "CLCIND.NS",
+      "name": "CLC Industries Limited",
       "exchange": "NSE"
     },
     {
@@ -3479,6 +3484,11 @@
     {
       "ticker": "EMUDHRA.NS",
       "name": "eMudhra Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "ENCUBE.NS",
+      "name": "Encube Ethicals Limited",
       "exchange": "NSE"
     },
     {
@@ -4857,11 +4867,6 @@
       "exchange": "NSE"
     },
     {
-      "ticker": "HINDWAREAP.NS",
-      "name": "Hindware Home Innovation Limited",
-      "exchange": "NSE"
-    },
-    {
       "ticker": "HINDZINC.NS",
       "name": "Hindustan Zinc Limited",
       "exchange": "NSE"
@@ -5404,6 +5409,11 @@
     {
       "ticker": "INSPIRISYS.NS",
       "name": "Inspirisys Solutions Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "INTEGRIS.NS",
+      "name": "Integris Medtech Limited",
       "exchange": "NSE"
     },
     {
@@ -6922,11 +6932,6 @@
       "exchange": "NSE"
     },
     {
-      "ticker": "MAHSCOOTER.NS",
-      "name": "Maharashtra Scooters Limited",
-      "exchange": "NSE"
-    },
-    {
       "ticker": "MAHSEAMLES.NS",
       "name": "Maharashtra Seamless Limited",
       "exchange": "NSE"
@@ -7124,6 +7129,11 @@
     {
       "ticker": "MASTERTR.NS",
       "name": "Master Trust Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "MATANGI.NS",
+      "name": "Matangi Rubber Limited",
       "exchange": "NSE"
     },
     {
@@ -7514,6 +7524,11 @@
     {
       "ticker": "MONEYVIEW.NS",
       "name": "Moneyview Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "MONOMARK.NS",
+      "name": "Monomark Engineering (India) Limited",
       "exchange": "NSE"
     },
     {
@@ -9232,6 +9247,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "RAJCC.NS",
+      "name": "Raj Consumer Care Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "RAJMET.NS",
       "name": "Rajnandini Metal Limited",
       "exchange": "NSE"
@@ -9589,11 +9609,6 @@
     {
       "ticker": "ROLLT.NS",
       "name": "Rollatainers Limited",
-      "exchange": "NSE"
-    },
-    {
-      "ticker": "ROML.NS",
-      "name": "Raj Oil Mills Limited",
       "exchange": "NSE"
     },
     {
@@ -10642,6 +10657,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "SKCIL.NS",
+      "name": "Shri Keshav Cements and Infra Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "SKFINDIA.NS",
       "name": "SKF India Limited",
       "exchange": "NSE"
@@ -10684,11 +10704,6 @@
     {
       "ticker": "SMCGLOBAL.NS",
       "name": "SMC Global Securities Limited",
-      "exchange": "NSE"
-    },
-    {
-      "ticker": "SMLMAH-RE.NS",
-      "name": "SML Mahindra Limited-RE",
       "exchange": "NSE"
     },
     {
@@ -11317,6 +11332,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "SWARA.NS",
+      "name": "Swara Baby Products Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "SWARAJ.NS",
       "name": "Swaraj Suiting Limited",
       "exchange": "NSE"
@@ -11727,6 +11747,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "TIERAMET.NS",
+      "name": "Tieramet Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "TIGERLOGS.NS",
       "name": "Tiger Logistics (India) Limited",
       "exchange": "NSE"
@@ -11809,6 +11834,11 @@
     {
       "ticker": "TMB.NS",
       "name": "Tamilnad Mercantile Bank Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "TMCINDIA.NS",
+      "name": "TMC Transformers (India) Limited",
       "exchange": "NSE"
     },
     {
@@ -11914,6 +11944,11 @@
     {
       "ticker": "TRAVELFOOD.NS",
       "name": "Travel Food Services Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "TRAVELPLUS.NS",
+      "name": "Travelstack Tech Limited",
       "exchange": "NSE"
     },
     {
