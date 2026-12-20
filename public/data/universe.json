@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-13T15:33:37.393Z",
+  "generated_at": "2026-12-20T07:37:41.477Z",
   "list_source": "NSE archives EQUITY_L",
   "seed_fallback_used": false,
   "list_attempts": [
     {
       "name": "NSE archives EQUITY_L",
       "status": 200,
-      "rows": 2615
+      "rows": 2625
     }
   ],
-  "total": 2615,
+  "total": 2625,
   "by_exchange": {
-    "NSE": 2615
+    "NSE": 2625
   },
   "note": "Candidate list (no coverage-probe). Coverage is determined by the batch scrape; see dcf-metadata.json.",
-  "ms": 744,
+  "ms": 720,
   "tickers": [
     {
       "ticker": "20MICRONS.NS",
@@ -922,6 +922,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "ARCOTECH.NS",
+      "name": "Arcotech Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "ARDEE.NS",
       "name": "Ardee Industries Limited",
       "exchange": "NSE"
@@ -1204,6 +1209,11 @@
     {
       "ticker": "ATLASCYCLE.NS",
       "name": "Atlas Cycles (Haryana) Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "ATOMBERG.NS",
+      "name": "Atomberg Technologies Limited",
       "exchange": "NSE"
     },
     {
@@ -3737,6 +3747,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "FIBE.NS",
+      "name": "Social Worth Technologies Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "FIBERWEB.NS",
       "name": "Fiberweb (India) Limited",
       "exchange": "NSE"
@@ -4522,6 +4537,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "GUJVICTORY.NS",
+      "name": "Gujarat Victory Forgings Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "GULFOILLUB.NS",
       "name": "Gulf Oil Lubricants India Limited",
       "exchange": "NSE"
@@ -5174,6 +5194,11 @@
     {
       "ticker": "INA.NS",
       "name": "Insolation Energy Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "INCRDFIN.NS",
+      "name": "InCred Holdings Limited",
       "exchange": "NSE"
     },
     {
@@ -6407,6 +6432,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "KRISHNAGVK.NS",
+      "name": "KRISHNA GVK LUXURY HOTELS LIMITED",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "KRITI.NS",
       "name": "Kriti Industries (India) Limited",
       "exchange": "NSE"
@@ -6524,6 +6554,11 @@
     {
       "ticker": "LAKSHMIMIL.NS",
       "name": "Lakshmi Mills Company Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "LALBABA.NS",
+      "name": "Lalbaba Engineering Limited",
       "exchange": "NSE"
     },
     {
@@ -7262,6 +7297,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "MEHTAHITEC.NS",
+      "name": "Mehta Hitech Industries Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "MEIL.NS",
       "name": "Mangal Electrical Industries Limited",
       "exchange": "NSE"
@@ -7357,6 +7397,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "MILEGEARS.NS",
+      "name": "Milestone Gears Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "MILKYMIST.NS",
       "name": "Milky Mist Dairy Food Limited",
       "exchange": "NSE"
@@ -7389,11 +7434,6 @@
     {
       "ticker": "MITSU.NS",
       "name": "Mitsu Chem Plast Limited",
-      "exchange": "NSE"
-    },
-    {
-      "ticker": "MITTAL.NS",
-      "name": "Mittal Life Style Limited",
       "exchange": "NSE"
     },
     {
@@ -9049,6 +9089,11 @@
     {
       "ticker": "PRIORITY.NS",
       "name": "Priority Jewels Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "PRISMOYO.NS",
+      "name": "Oravel Stays Limited",
       "exchange": "NSE"
     },
     {
@@ -11417,11 +11462,6 @@
       "exchange": "NSE"
     },
     {
-      "ticker": "TAJGVK.NS",
-      "name": "Taj GVK Hotels & Resorts Limited",
-      "exchange": "NSE"
-    },
-    {
       "ticker": "TAKE.NS",
       "name": "TAKE Limited",
       "exchange": "NSE"
@@ -11439,6 +11479,11 @@
     {
       "ticker": "TANAA.NS",
       "name": "Taneja Aerospace & Aviation Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "TANFACIND.NS",
+      "name": "Tanfac Industries Limited",
       "exchange": "NSE"
     },
     {
@@ -12454,6 +12499,11 @@
     {
       "ticker": "VERANDA.NS",
       "name": "Veranda Learning Solutions Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "VERITASFIN.NS",
+      "name": "Veritas Finance Limited",
       "exchange": "NSE"
     },
     {
