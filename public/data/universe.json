@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-20T07:37:41.477Z",
+  "generated_at": "2026-12-27T08:14:16.634Z",
   "list_source": "NSE archives EQUITY_L",
   "seed_fallback_used": false,
   "list_attempts": [
     {
       "name": "NSE archives EQUITY_L",
       "status": 200,
-      "rows": 2625
+      "rows": 2630
     }
   ],
-  "total": 2625,
+  "total": 2630,
   "by_exchange": {
-    "NSE": 2625
+    "NSE": 2630
   },
   "note": "Candidate list (no coverage-probe). Coverage is determined by the batch scrape; see dcf-metadata.json.",
-  "ms": 720,
+  "ms": 921,
   "tickers": [
     {
       "ticker": "20MICRONS.NS",
@@ -884,6 +884,11 @@
     {
       "ticker": "APOORVA.NS",
       "name": "Apoorva Leasing Finance and Investment Company Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "APPLCONTNR.NS",
+      "name": "APPL Containers Limited",
       "exchange": "NSE"
     },
     {
@@ -2219,6 +2224,11 @@
     {
       "ticker": "CARERATING.NS",
       "name": "CARE Ratings Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "CARLINDIA.NS",
+      "name": "Carlsberg India Limited",
       "exchange": "NSE"
     },
     {
@@ -4907,11 +4917,6 @@
       "exchange": "NSE"
     },
     {
-      "ticker": "HITECHCORP.NS",
-      "name": "Hitech Corporation Limited",
-      "exchange": "NSE"
-    },
-    {
       "ticker": "HITECHGEAR.NS",
       "name": "The Hi-Tech Gears Limited",
       "exchange": "NSE"
@@ -4964,6 +4969,11 @@
     {
       "ticker": "HORIZONIND.NS",
       "name": "Horizon Industrial Parks Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "HOTELPOLO.NS",
+      "name": "Hotel Polo Towers Limited",
       "exchange": "NSE"
     },
     {
@@ -10642,6 +10652,11 @@
       "exchange": "NSE"
     },
     {
+      "ticker": "SILLVERTON.NS",
+      "name": "Sillverton Industries Limited",
+      "exchange": "NSE"
+    },
+    {
       "ticker": "SILVERTUC.NS",
       "name": "Silver Touch Technologies Limited",
       "exchange": "NSE"
@@ -11349,6 +11364,11 @@
     {
       "ticker": "SUZLON.NS",
       "name": "Suzlon Energy Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "SVATANTRA.NS",
+      "name": "Svatantra Microfin Limited",
       "exchange": "NSE"
     },
     {
@@ -12184,6 +12204,11 @@
     {
       "ticker": "UGROCAP.NS",
       "name": "Ugro Capital Limited",
+      "exchange": "NSE"
+    },
+    {
+      "ticker": "UJINPHARMA.NS",
+      "name": "Ujin Pharma Limited",
       "exchange": "NSE"
     },
     {
